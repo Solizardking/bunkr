@@ -1,0 +1,1 @@
+{"description":"Bunker Mode — create and manage your own Squads v4 multisig on Clawd Chain.","name":"bunker-mode","private":true,"scripts":{"serve":"node serve.mjs","test":"node test/test.mjs"},"type":"module","version":"0.1.0"}

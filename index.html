@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bunker Mode — Squads multisig on Clawd Chain</title>
+<meta name="description" content="Create and manage your own Squads v4 multisig (a bunker) on Clawd Chain. Browser-wallet signing only — the app never holds keys.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">🦞</div>
+    <div>
+      <h1>BUNKER MODE</h1>
+      <p class="tagline">Your own Squads v4 multisig on Clawd Chain</p>
+    </div>
+  </div>
+  <div id="wallet-area" class="wallet-area">
+    <button id="connect-btn" class="btn btn-primary">Connect wallet</button>
+    <div id="wallet-list" class="wallet-list hidden"></div>
+    <div id="wallet-connected" class="wallet-connected hidden">
+      <span class="dot"></span>
+      <span id="wallet-name"></span>
+      <code id="wallet-address"></code>
+    </div>
+  </div>
+</header>
+
+<section id="program-status" class="status-banner status-loading">
+  Checking the multisig program on Clawd Chain…
+</section>
+
+<main class="layout">
+  <section class="card" id="create-card">
+    <h2>Create a bunker</h2>
+    <p class="muted">
+      A bunker is a Squads v4 multisig: a vault controlled by M-of-N members.
+      Funds in the vault can only move when the threshold of members approves.
+      Your wallet signs in your browser — this page never sees a private key.
+    </p>
+    <label class="field-label">Members</label>
+    <div id="member-rows"></div>
+    <button id="add-member" class="btn btn-ghost" type="button">+ Add member</button>
+    <div class="threshold-row">
+      <label class="field-label" for="threshold">Approval threshold</label>
+      <input id="threshold" type="number" min="1" value="1" step="1">
+      <span class="muted" id="threshold-hint"></span>
+    </div>
+    <button id="create-btn" class="btn btn-primary btn-wide" type="button" disabled>Create bunker</button>
+    <div id="create-result" class="result hidden"></div>
+  </section>
+
+  <section class="card" id="my-bunkers-card">
+    <div class="card-head">
+      <h2>My bunkers</h2>
+      <button id="refresh-bunkers" class="btn btn-ghost" type="button">Refresh</button>
+    </div>
+    <div id="bunker-list" class="bunker-list">
+      <p class="muted">Connect a wallet to see the bunkers it belongs to.</p>
+    </div>
+  </section>
+</main>
+
+<section id="bunker-detail" class="card detail hidden"></section>
+
+<div id="toast" class="toast hidden"></div>
+
+<footer class="footer">
+  <p>
+    Program: <code>7mTZGnBiUvSDRXnELXmMUKH77Jx4Mhxwo7w4VRbZ2hGy</code> · Chain: Clawd Chain
+    (<code>https://rpc.clawdchain.trade</code>) · Protocol: Squads v4 (our own deployment).
+  </p>
+  <p class="muted">
+    Clawd Chain is a development/test network — CLAWD on Clawd Chain has no mainnet value.
+    Bunker Mode is unaudited software interacting with an unaudited deployment; verify
+    addresses before you sign anything.
+  </p>
+</footer>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

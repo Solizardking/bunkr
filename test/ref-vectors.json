@@ -1,0 +1,191 @@
+{
+ "program_id": "7mTZGnBiUvSDRXnELXmMUKH77Jx4Mhxwo7w4VRbZ2hGy",
+ "disc": {
+  "multisig_create_v2": "32ddc75d28f58be9",
+  "vault_transaction_create": "30fa4ea8d0e2dad3",
+  "proposal_create": "dc3c49e01e6c4f9f",
+  "proposal_approve": "9025a488bcd82af8",
+  "proposal_reject": "f33e869ce66af687",
+  "vault_transaction_execute": "c208a15799a419ab",
+  "program_config_init": "b8bcc6c3cd7c75d8"
+ },
+ "account_disc": {
+  "Multisig": "e07479ba44a14fec",
+  "Proposal": "1a5ebdbb74883521",
+  "VaultTransaction": "a8faa264510ea2cf",
+  "ProgramConfig": "c4d25ae790958c3f"
+ },
+ "program_config_pda": "Aoktw7FVk4GjLZD2PUgHz44rdCk3WKpE7r3uaV5kZB1X",
+ "multisig_pda": "8dv2iRJMpSjBu2SQEMUyG5i25ZVUjNLrfVP3LhNnSYak",
+ "vault0": "3jS1cu4BJ6xrofS6PusYbzknUVgX31HP14q5jvxsau4M",
+ "transaction_pda_1": "BezcVMsa1eM6c5WGrFThwcaHUo9ePcwDk7RKdb4nwtTq",
+ "proposal_pda_1": "7rJp6bG29DEVdLmwtWyZEffiXbPsH9kE5RTqgniZMqx5",
+ "multisig_create_ix": {
+  "program": "7mTZGnBiUvSDRXnELXmMUKH77Jx4Mhxwo7w4VRbZ2hGy",
+  "accounts": [
+   {
+    "pubkey": "Aoktw7FVk4GjLZD2PUgHz44rdCk3WKpE7r3uaV5kZB1X",
+    "signer": false,
+    "writable": false
+   },
+   {
+    "pubkey": "8UBxVKHBwzLhQX7J8mKvw894KDUnwK6rAL4gDzZM1QvV",
+    "signer": false,
+    "writable": true
+   },
+   {
+    "pubkey": "8dv2iRJMpSjBu2SQEMUyG5i25ZVUjNLrfVP3LhNnSYak",
+    "signer": false,
+    "writable": true
+   },
+   {
+    "pubkey": "J2xccRtuG43drESLYznHhLhQkLTdfepcKYbiQ9BsJVaf",
+    "signer": true,
+    "writable": false
+   },
+   {
+    "pubkey": "GmaDrppBC7P5ARKV8g3djiwP89vz1jLK23V2GBjuAEGB",
+    "signer": true,
+    "writable": true
+   },
+   {
+    "pubkey": "11111111111111111111111111111111",
+    "signer": false,
+    "writable": false
+   }
+  ],
+  "data": "32ddc75d28f58be900020002000000ea4a6c63e29c520abef5507b132ec5f9954776aebebe7b92421eea691446d22c0766be7e332c7a453332bd9d0a7f7db055f5c5ef1a06ada66d98b39fb6810c473a07000000000000"
+ },
+ "transfer_message_bytes": "0101010300000028960c284a99407f68731d29ff924d0ac714bab472d8d742f415733f4623d1fa91a28a0b74381593a4d9469579208926afc8ad82c8839b7644359b9eba9a4b3a000000000000000000000000000000000000000000000000000000000000000001000000020200000000010c00000002000000404b4c000000000000000000",
+ "vault_tx_create_ix": {
+  "program": "7mTZGnBiUvSDRXnELXmMUKH77Jx4Mhxwo7w4VRbZ2hGy",
+  "accounts": [
+   {
+    "pubkey": "8dv2iRJMpSjBu2SQEMUyG5i25ZVUjNLrfVP3LhNnSYak",
+    "signer": false,
+    "writable": true
+   },
+   {
+    "pubkey": "BezcVMsa1eM6c5WGrFThwcaHUo9ePcwDk7RKdb4nwtTq",
+    "signer": false,
+    "writable": true
+   },
+   {
+    "pubkey": "GmaDrppBC7P5ARKV8g3djiwP89vz1jLK23V2GBjuAEGB",
+    "signer": true,
+    "writable": false
+   },
+   {
+    "pubkey": "GmaDrppBC7P5ARKV8g3djiwP89vz1jLK23V2GBjuAEGB",
+    "signer": true,
+    "writable": true
+   },
+   {
+    "pubkey": "11111111111111111111111111111111",
+    "signer": false,
+    "writable": false
+   }
+  ],
+  "data": "30fa4ea8d0e2dad30000860000000101010300000028960c284a99407f68731d29ff924d0ac714bab472d8d742f415733f4623d1fa91a28a0b74381593a4d9469579208926afc8ad82c8839b7644359b9eba9a4b3a000000000000000000000000000000000000000000000000000000000000000001000000020200000000010c00000002000000404b4c00000000000000000000"
+ },
+ "proposal_create_ix": {
+  "program": "7mTZGnBiUvSDRXnELXmMUKH77Jx4Mhxwo7w4VRbZ2hGy",
+  "accounts": [
+   {
+    "pubkey": "8dv2iRJMpSjBu2SQEMUyG5i25ZVUjNLrfVP3LhNnSYak",
+    "signer": false,
+    "writable": false
+   },
+   {
+    "pubkey": "7rJp6bG29DEVdLmwtWyZEffiXbPsH9kE5RTqgniZMqx5",
+    "signer": false,
+    "writable": true
+   },
+   {
+    "pubkey": "GmaDrppBC7P5ARKV8g3djiwP89vz1jLK23V2GBjuAEGB",
+    "signer": true,
+    "writable": false
+   },
+   {
+    "pubkey": "GmaDrppBC7P5ARKV8g3djiwP89vz1jLK23V2GBjuAEGB",
+    "signer": true,
+    "writable": true
+   },
+   {
+    "pubkey": "11111111111111111111111111111111",
+    "signer": false,
+    "writable": false
+   }
+  ],
+  "data": "dc3c49e01e6c4f9f010000000000000000"
+ },
+ "proposal_approve_ix": {
+  "program": "7mTZGnBiUvSDRXnELXmMUKH77Jx4Mhxwo7w4VRbZ2hGy",
+  "accounts": [
+   {
+    "pubkey": "8dv2iRJMpSjBu2SQEMUyG5i25ZVUjNLrfVP3LhNnSYak",
+    "signer": false,
+    "writable": false
+   },
+   {
+    "pubkey": "GmaDrppBC7P5ARKV8g3djiwP89vz1jLK23V2GBjuAEGB",
+    "signer": true,
+    "writable": true
+   },
+   {
+    "pubkey": "7rJp6bG29DEVdLmwtWyZEffiXbPsH9kE5RTqgniZMqx5",
+    "signer": false,
+    "writable": true
+   }
+  ],
+  "data": "9025a488bcd82af800"
+ },
+ "vault_execute_ix": {
+  "program": "7mTZGnBiUvSDRXnELXmMUKH77Jx4Mhxwo7w4VRbZ2hGy",
+  "accounts": [
+   {
+    "pubkey": "8dv2iRJMpSjBu2SQEMUyG5i25ZVUjNLrfVP3LhNnSYak",
+    "signer": false,
+    "writable": false
+   },
+   {
+    "pubkey": "7rJp6bG29DEVdLmwtWyZEffiXbPsH9kE5RTqgniZMqx5",
+    "signer": false,
+    "writable": true
+   },
+   {
+    "pubkey": "BezcVMsa1eM6c5WGrFThwcaHUo9ePcwDk7RKdb4nwtTq",
+    "signer": false,
+    "writable": false
+   },
+   {
+    "pubkey": "GmaDrppBC7P5ARKV8g3djiwP89vz1jLK23V2GBjuAEGB",
+    "signer": true,
+    "writable": false
+   },
+   {
+    "pubkey": "3jS1cu4BJ6xrofS6PusYbzknUVgX31HP14q5jvxsau4M",
+    "signer": false,
+    "writable": true
+   },
+   {
+    "pubkey": "AoVsGaj8MSJ6xwKxfFxo9iZWH3enC8RRTXKH2fx2F8os",
+    "signer": false,
+    "writable": true
+   },
+   {
+    "pubkey": "11111111111111111111111111111111",
+    "signer": false,
+    "writable": false
+   }
+  ],
+  "data": "c208a15799a419ab"
+ },
+ "addrs": {
+  "creator": "GmaDrppBC7P5ARKV8g3djiwP89vz1jLK23V2GBjuAEGB",
+  "create_key": "J2xccRtuG43drESLYznHhLhQkLTdfepcKYbiQ9BsJVaf",
+  "member2": "7v54NWdBtkjuAFJrLGsS2SXnuk8nKam81mZJeeYxVFi9",
+  "recipient": "AoVsGaj8MSJ6xwKxfFxo9iZWH3enC8RRTXKH2fx2F8os",
+  "treasury": "8UBxVKHBwzLhQX7J8mKvw894KDUnwK6rAL4gDzZM1QvV"
+ }
+}
